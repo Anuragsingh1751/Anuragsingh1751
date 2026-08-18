@@ -146,14 +146,3 @@ Exploratory Data Analysis on the Netflix dataset — uncovering trends across co
   <i>⭐ If you find my work interesting, feel free to star a repo or connect!</i>
 </p>
 
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Anuragsingh1751/Anuragsingh1751/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Anuragsingh1751/Anuragsingh1751/output/github-snake.svg"/>
-    <img alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/Anuragsingh1751/Anuragsingh1751/output/github-snake.svg"/>
-  </picture>
-</p>
