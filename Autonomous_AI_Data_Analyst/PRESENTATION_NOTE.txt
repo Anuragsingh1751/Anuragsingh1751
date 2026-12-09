@@ -1,0 +1,15 @@
+Autonomous AI Data Analyst
+
+Current implementation: Module 1 - Dataset Upload & Automatic Profiling.
+
+Implemented:
+- CSV and Excel upload
+- Dataset preview
+- Row and column counts
+- Duplicate row detection
+- Missing value summary
+- Column data types and unique-value counts
+- Numeric descriptive statistics
+- Downloadable JSON profiling summary
+
+Planned next modules: cleaning recommendations, natural-language querying, controlled Python/SQL analysis, agent orchestration, local LLM integration, predictive analytics and report generation.
