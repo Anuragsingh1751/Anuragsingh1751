@@ -1,3 +1,7 @@
+## Live Demo
+
+[Open Autonomous AI Data Analyst](https://autonomous-ai-data-analyst-anurag.streamlit.app/)
+
 # Autonomous AI Data Analyst
 
 An Agentic AI-powered platform for automated data analysis, visualization and predictive insights.
