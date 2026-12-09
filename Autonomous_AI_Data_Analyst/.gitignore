@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# Local data and model files
+data/private/
+models/
+*.gguf
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
