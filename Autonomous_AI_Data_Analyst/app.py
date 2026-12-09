@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+from pathlib import Path
 from src.data_profiler import profile_dataframe
 
 st.set_page_config(page_title="Autonomous AI Data Analyst", page_icon="📊", layout="wide")
@@ -12,7 +13,7 @@ uploaded_file = st.file_uploader("Upload a CSV or Excel file", type=["csv", "xls
 
 if uploaded_file is None:
     st.subheader("Try the sample dataset")
-    sample_path = "data/sample_sales.csv"
+    sample_path = Path(__file__).resolve().parent / "data" / "sample_sales.csv"
     try:
         df = pd.read_csv(sample_path)
         st.success("Sample dataset loaded.")
